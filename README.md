@@ -1,2 +1,1 @@
-# simon
 Simon Game
